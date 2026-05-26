@@ -1,0 +1,233 @@
+# SkillCraft – keyboard_layout.py
+
+from config import FINGER_COLORS
+
+# -- Which finger presses each key ---------------------------------------------
+KEY_FINGER: dict[str, str] = {
+    # Numbers row
+    "`": "left_pinky",
+    "1": "left_pinky",
+    "2": "left_ring",
+    "3": "left_middle",
+    "4": "left_index",
+    "5": "left_index",
+    "6": "right_index",
+    "7": "right_index",
+    "8": "right_middle",
+    "9": "right_ring",
+    "0": "right_pinky",
+    "-": "right_pinky",
+    "=": "right_pinky",
+    # QWERTY en row
+    "q": "left_pinky",
+    "w": "left_ring",
+    "e": "left_middle",
+    "r": "left_index",
+    "t": "left_index",
+    "y": "right_index",
+    "u": "right_index",
+    "i": "right_middle",
+    "o": "right_ring",
+    "p": "right_pinky",
+    "[": "right_pinky",
+    "]": "right_pinky",
+    "\\": "right_pinky",
+    # QWERTY ru row
+    "й": "left_pinky",
+    "ц": "left_ring",
+    "у": "left_middle",
+    "к": "left_index",
+    "е": "left_index",
+    "н": "right_index",
+    "г": "right_index",
+    "ш": "right_middle",
+    "щ": "right_ring",
+    "з": "right_pinky",
+    # Home en row
+    "a": "left_pinky",
+    "s": "left_ring",
+    "d": "left_middle",
+    "f": "left_index",
+    "g": "left_index",
+    "h": "right_index",
+    "j": "right_index",
+    "k": "right_middle",
+    "l": "right_ring",
+    ";": "right_pinky",
+    "'": "right_pinky",
+    # Home ru row
+    "ф": "left_pinky",
+    "ы": "left_ring",
+    "в": "left_middle",
+    "а": "left_index",
+    "п": "left_index",
+    "р": "right_index",
+    "о": "right_index",
+    "л": "right_middle",
+    "д": "right_ring",
+    # Bottom en row
+    "z": "left_pinky",
+    "x": "left_ring",
+    "c": "left_middle",
+    "v": "left_index",
+    "b": "left_index",
+    "n": "right_index",
+    "m": "right_index",
+    ",": "right_middle",
+    ".": "right_ring",
+    "/": "right_pinky",
+    # Bottom ru row
+    "я": "left_pinky",
+    "ч": "left_ring",
+    "с": "left_middle",
+    "м": "left_index",
+    "и": "left_index",
+    "т": "right_index",
+    "ь": "right_index",
+    # Space
+    " ": "thumb",
+}
+
+# English keyboard
+KEYBOARD_ROWS_EN = [
+    [
+        ("`", "`", 1),
+        ("1", "1", 1),
+        ("2", "2", 1),
+        ("3", "3", 1),
+        ("4", "4", 1),
+        ("5", "5", 1),
+        ("6", "6", 1),
+        ("7", "7", 1),
+        ("8", "8", 1),
+        ("9", "9", 1),
+        ("0", "0", 1),
+        ("-", "-", 1),
+        ("=", "=", 1),
+        ("backspace", "⌫", 2),
+    ],
+    [
+        ("tab", "⇥", 1.5),
+        ("q", "Q", 1),
+        ("w", "W", 1),
+        ("e", "E", 1),
+        ("r", "R", 1),
+        ("t", "T", 1),
+        ("y", "Y", 1),
+        ("u", "U", 1),
+        ("i", "I", 1),
+        ("o", "O", 1),
+        ("p", "P", 1),
+        ("[", "[", 1),
+        ("]", "]", 1),
+        ("\\", "\\", 1.5),
+    ],
+    [
+        ("caps", "⇪", 1.75),
+        ("a", "A", 1),
+        ("s", "S", 1),
+        ("d", "D", 1),
+        ("f", "F", 1),
+        ("g", "G", 1),
+        ("h", "H", 1),
+        ("j", "J", 1),
+        ("k", "K", 1),
+        ("l", "L", 1),
+        (";", ";", 1),
+        ("'", "'", 1),
+        ("enter", "↵", 2.25),
+    ],
+    [
+        ("lshift", "⇧", 2.25),
+        ("z", "Z", 1),
+        ("x", "X", 1),
+        ("c", "C", 1),
+        ("v", "V", 1),
+        ("b", "B", 1),
+        ("n", "N", 1),
+        ("m", "M", 1),
+        (",", ",", 1),
+        (".", ".", 1),
+        ("/", "/", 1),
+        ("rshift", "⇧", 2.75),
+    ],
+]
+
+# Russian keyboard
+KEYBOARD_ROWS_RU = [
+    [
+        ("`", "`", 1),
+        ("1", "1", 1),
+        ("2", "2", 1),
+        ("3", "3", 1),
+        ("4", "4", 1),
+        ("5", "5", 1),
+        ("6", "6", 1),
+        ("7", "7", 1),
+        ("8", "8", 1),
+        ("9", "9", 1),
+        ("0", "0", 1),
+        ("-", "-", 1),
+        ("=", "=", 1),
+        ("backspace", "⌫", 2),
+    ],
+    [
+        ("tab", "⇥", 1.5),
+        ("й", "Й", 1),
+        ("ц", "Ц", 1),
+        ("у", "У", 1),
+        ("к", "К", 1),
+        ("е", "Е", 1),
+        ("н", "Н", 1),
+        ("г", "Г", 1),
+        ("ш", "Ш", 1),
+        ("щ", "Щ", 1),
+        ("з", "З", 1),
+        ("[", "[", 1),
+        ("]", "]", 1),
+        ("\\", "\\", 1.5),
+    ],
+    [
+        ("caps", "⇪", 1.75),
+        ("ф", "Ф", 1),
+        ("ы", "Ы", 1),
+        ("в", "В", 1),
+        ("а", "А", 1),
+        ("п", "П", 1),
+        ("р", "Р", 1),
+        ("о", "О", 1),
+        ("л", "Л", 1),
+        ("д", "Д", 1),
+        (";", ";", 1),
+        ("'", "'", 1),
+        ("enter", "↵", 2.25),
+    ],
+    [
+        ("lshift", "⇧", 2.25),
+        ("я", "Я", 1),
+        ("ч", "Ч", 1),
+        ("с", "С", 1),
+        ("м", "М", 1),
+        ("и", "И", 1),
+        ("т", "Т", 1),
+        ("ь", "Ь", 1),
+        (",", ",", 1),
+        (".", ".", 1),
+        ("/", "/", 1),
+        ("rshift", "⇧", 2.75),
+    ],
+]
+
+
+SPACE_ROW = [("space", "SPACE", 10)]
+
+ROW_X_OFFSETS_UNITS = [0, 0.5, 0.75, 1.25]
+
+
+def get_finger(char: str) -> str | None:
+    return KEY_FINGER.get(char.lower())
+
+
+def get_finger_color(char: str) -> tuple:
+    f = get_finger(char)
+    return FINGER_COLORS.get(f, (120, 120, 140)) if f else (120, 120, 140)
